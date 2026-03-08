@@ -1,0 +1,9 @@
+{
+	"id": "vim-paste",
+	"name": "Vim System Paste",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Makes p/P in Vim mode paste from the system clipboard",
+	"author": "Tal",
+	"isDesktopOnly": true
+}
